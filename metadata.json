@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Store",
+  "description": "A full-fledged e-commerce store with product listings, shopping cart, checkout, JWT authentication, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
